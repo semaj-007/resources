@@ -1,0 +1,14 @@
+C:\Users\KELE\source\repos\Tutoring\Tutoring\bin\Debug\net8.0\Tutoring.exe
+C:\Users\KELE\source\repos\Tutoring\Tutoring\bin\Debug\net8.0\Tutoring.deps.json
+C:\Users\KELE\source\repos\Tutoring\Tutoring\bin\Debug\net8.0\Tutoring.runtimeconfig.json
+C:\Users\KELE\source\repos\Tutoring\Tutoring\bin\Debug\net8.0\Tutoring.dll
+C:\Users\KELE\source\repos\Tutoring\Tutoring\bin\Debug\net8.0\Tutoring.pdb
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.AssemblyInfoInputs.cache
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.AssemblyInfo.cs
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.csproj.CoreCompileInputs.cache
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.dll
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\refint\Tutoring.dll
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.pdb
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\Tutoring.genruntimeconfig.cache
+C:\Users\KELE\source\repos\Tutoring\Tutoring\obj\Debug\net8.0\ref\Tutoring.dll
